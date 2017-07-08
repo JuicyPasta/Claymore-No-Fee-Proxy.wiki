@@ -3,7 +3,7 @@
 If you use "non-classic" or custom pool, you have to redirect the domain and port which are been hard-coded for DevFee mining.
 This tutorial is for Windows OS.
 
-1. ## Redirecting the domain 
+## 1.  Redirecting the domain 
 Edit the host file as Administrator. 
 _C:/Windows/System32/drivers/etc/hosts_
 
@@ -36,7 +36,7 @@ Place this at the end:
 
 Make sure your real mining pool is not listed in this file!
 
-2. ## Redirecting the ports
+## 2. Redirecting the ports
 
 Open CMD and execute
 `netsh interface portproxy add v4tov4 listenport=3333 listenaddress=127.0.0.1 connectport=8888 connectaddress=127.0.0.1

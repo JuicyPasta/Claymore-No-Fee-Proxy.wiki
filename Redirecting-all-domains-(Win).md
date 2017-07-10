@@ -9,6 +9,11 @@ _C:/Windows/System32/drivers/etc/hosts_
 
 Place this at the end:
 ```
+127.0.0.1 us1.ethermine.org
+127.0.0.1 us2.ethermine.org
+127.0.0.1 eu1.ethermine.org
+127.0.0.1 eu2.ethermine.org
+127.0.0.1 asia1.ethermine.org
 127.0.0.1 eth-asia1.nanopool.org
 127.0.0.1 eth-us-west1.nanopool.org
 127.0.0.1 eth-us-east1.nanopool.org

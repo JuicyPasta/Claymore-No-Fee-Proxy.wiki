@@ -11,5 +11,5 @@ All of this was tested with _Claymore ETH Dual 9.7 (WIN)_
 * In his readme we can find: `Attempts to cheat and remove dev fee will cause a bit slower mining speed (same as "-nofee 1") though miner will show same hashrate.
 Miner cannot just stop if cheat is detected because creators of cheats would know that the cheat does not work and they would find new tricks. If miner does not show any errors or slowdowns, they are happy.`   
 So he will try to detect our software and hide it as it maximum. (Or it's just psychological manipulation)
-* Following the readme, the devfee is working with the same pool as you set to mine. If he cannot, it will choose randomly between Ethermine, nanopool dwarfpool and ethpool.
+* Following the readme, the devfee is working with the same pool as you set to mine.
 * DevFee is always taken in ETH (or ETC,EXP if specified)

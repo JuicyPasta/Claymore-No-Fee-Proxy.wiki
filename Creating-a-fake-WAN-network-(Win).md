@@ -11,4 +11,4 @@
 * You must have ONE gateway (LAN)
 * Change every localhost entry for your new fake WAN ip address  
 In our case 127.0.0.1 becomes 194.12.12.2  
-You have to change it in your host file and in the python script arg.
+You have to change it in the python script arg and eventually in your host file.

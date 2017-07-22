@@ -1,6 +1,6 @@
 # Redirecting all DevFee domains
 
-If you use "non-classic" or custom pool, you have to redirect the domain and port which are been hard-coded for DevFee mining.
+If you use ETH-fork (or `-allcoins 1`), you have to redirect the domain and port which are been hard-coded for DevFee mining.
 This tutorial is for Linux OS.
 
 ## 1.  Redirecting the domain 
